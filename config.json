@@ -1,0 +1,9 @@
+{
+    "project_name": "AI Semantic Resume Screener",
+    "version": "0.1.0",
+    "embedding_model": "all-MiniLM-L6-v2",
+    "data_dirs": {
+        "resumes": "data/resumes/",
+        "job_descriptions": "data/job_descriptions/"
+    }
+}
