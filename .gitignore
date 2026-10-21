@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+
+# Data files 
+data/resumes/*
+!data/resumes/.gitkeep
+data/job_descriptions/*
+!data/job_descriptions/.gitkeep
+
+# IDEs
+.vscode/
+.sublime/
